@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-04T20:38:09.657898+09:00",
-  "market_date": "2026-12-04",
+  "generated_at": "2026-12-07T12:05:26.527479+09:00",
+  "market_date": "2026-12-07",
   "status": "ok",
   "message": "전일 차트와 장전 수급을 결합한 상승 가능성 점수",
-  "candidate_count": 225,
-  "history_checked": 40,
+  "candidate_count": 350,
+  "history_checked": 60,
   "stocks": [
     {
-      "code": "328130_AL",
-      "name": "루닛",
-      "price": 15980.0,
-      "volume": "3276558",
+      "code": "089860_AL",
+      "name": "롯데렌탈",
+      "price": 57900.0,
+      "volume": "2160",
       "change_pct": 0.0,
-      "expected_volume": 3276558,
+      "expected_volume": 2160,
       "turnover": 0.0,
       "bid_ask_ratio": 1.0,
-      "rsi14": 56.6,
-      "distance20_pct": -1.39,
-      "turnover_ratio_5_20": 1.1,
-      "score": 46.1
+      "rsi14": 30.8,
+      "distance20_pct": -0.7,
+      "turnover_ratio_5_20": 0.54,
+      "score": 47.2
     }
   ],
   "warnings": [
