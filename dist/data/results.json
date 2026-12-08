@@ -1,25 +1,25 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-07T13:26:52.709722+09:00",
-  "market_date": "2026-12-07",
+  "generated_at": "2026-12-08T16:27:27.306755+09:00",
+  "market_date": "2026-12-08",
   "status": "ok",
   "message": "전일 차트와 장전 수급을 결합한 상승 가능성 점수",
-  "candidate_count": 348,
-  "history_checked": 59,
+  "candidate_count": 385,
+  "history_checked": 60,
   "stocks": [
     {
-      "code": "089860_AL",
-      "name": "롯데렌탈",
-      "price": 58000.0,
-      "volume": "3007",
-      "change_pct": 0.0,
-      "expected_volume": 3007,
+      "code": "302440_AL",
+      "name": "SK바이오사이언스",
+      "price": 39100.0,
+      "change": "+0.51",
+      "change_pct": 0.51,
+      "expected_volume": 0,
       "turnover": 0.0,
       "bid_ask_ratio": 1.0,
-      "rsi14": 30.8,
-      "distance20_pct": -0.7,
-      "turnover_ratio_5_20": 0.54,
-      "score": 47.2
+      "rsi14": 52.8,
+      "distance20_pct": 0.31,
+      "turnover_ratio_5_20": 0.9,
+      "score": 46.1
     }
   ],
   "warnings": [
