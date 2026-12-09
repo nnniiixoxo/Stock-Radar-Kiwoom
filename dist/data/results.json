@@ -1,25 +1,41 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-08T17:28:27.919912+09:00",
-  "market_date": "2026-12-08",
+  "generated_at": "2026-12-09T15:30:30.724776+09:00",
+  "market_date": "2026-12-09",
   "status": "ok",
   "message": "전일 차트와 장전 수급을 결합한 상승 가능성 점수",
-  "candidate_count": 382,
-  "history_checked": 59,
+  "candidate_count": 332,
+  "history_checked": 60,
   "stocks": [
     {
       "code": "089860_AL",
       "name": "롯데렌탈",
-      "price": 58400.0,
-      "volume": "33832",
-      "change_pct": 0.0,
-      "expected_volume": 33832,
+      "price": 58300.0,
+      "change": "+0.17",
+      "volume": "376569",
+      "change_pct": 0.17,
+      "expected_volume": 376569,
       "turnover": 0.0,
       "bid_ask_ratio": 1.0,
-      "rsi14": 47.1,
-      "distance20_pct": -0.03,
-      "turnover_ratio_5_20": 0.38,
-      "score": 51.8
+      "rsi14": 43.8,
+      "distance20_pct": -0.19,
+      "turnover_ratio_5_20": 0.71,
+      "score": 64.0
+    },
+    {
+      "code": "003490_AL",
+      "name": "대한항공",
+      "price": 31000.0,
+      "change": "-1.27",
+      "volume": "1024906",
+      "change_pct": -1.27,
+      "expected_volume": 1024906,
+      "turnover": 0.0,
+      "bid_ask_ratio": 1.0,
+      "rsi14": 41.0,
+      "distance20_pct": -0.65,
+      "turnover_ratio_5_20": 0.82,
+      "score": 59.0
     }
   ],
   "warnings": [
