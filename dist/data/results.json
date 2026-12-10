@@ -1,27 +1,27 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-10T19:13:35.341273+09:00",
+  "generated_at": "2026-12-10T20:27:10.312887+09:00",
   "market_date": "2026-12-10",
   "status": "ok",
   "message": "전일 차트와 장전 수급을 결합한 상승 가능성 점수",
-  "candidate_count": 390,
+  "candidate_count": 233,
   "history_checked": 59,
   "stocks": [
     {
       "code": "030530_AL",
       "name": "원익홀딩스",
-      "price": 31950.0,
-      "change": "+0.16",
-      "bid": "+31950",
-      "ask": "+32000",
-      "turnover": 170342.0,
-      "change_pct": 0.16,
+      "price": 32100.0,
+      "change": "+0.63",
+      "bid": "+32050",
+      "ask": "+32100",
+      "turnover": 173668.0,
+      "change_pct": 0.63,
       "expected_volume": 0,
       "bid_ask_ratio": 1.0,
-      "rsi14": 52.7,
-      "distance20_pct": 2.49,
+      "rsi14": 53.0,
+      "distance20_pct": 2.94,
       "turnover_ratio_5_20": 0.71,
-      "score": 51.1
+      "score": 49.8
     }
   ],
   "warnings": [
