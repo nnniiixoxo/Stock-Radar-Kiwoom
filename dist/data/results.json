@@ -1,25 +1,39 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-14T18:53:12.957643+09:00",
+  "generated_at": "2026-12-14T19:56:06.170002+09:00",
   "market_date": "2026-12-14",
   "status": "ok",
   "message": "전일 차트와 장전 수급을 결합한 상승 가능성 점수",
-  "candidate_count": 376,
+  "candidate_count": 379,
   "history_checked": 59,
   "stocks": [
     {
+      "code": "011200_AL",
+      "name": "HMM",
+      "price": 23200.0,
+      "volume": "1626740",
+      "change_pct": 0.0,
+      "expected_volume": 1626740,
+      "turnover": 0.0,
+      "bid_ask_ratio": 1.0,
+      "rsi14": 60.3,
+      "distance20_pct": 1.31,
+      "turnover_ratio_5_20": 1.35,
+      "score": 50.1
+    },
+    {
       "code": "030530_AL",
       "name": "원익홀딩스",
-      "price": 29750.0,
-      "change": "+0.17",
-      "change_pct": 0.17,
+      "price": 29550.0,
+      "change": "-0.51",
+      "change_pct": -0.51,
       "expected_volume": 0,
       "turnover": 0.0,
       "bid_ask_ratio": 1.0,
-      "rsi14": 49.5,
-      "distance20_pct": -4.02,
+      "rsi14": 48.9,
+      "distance20_pct": -4.78,
       "turnover_ratio_5_20": 0.7,
-      "score": 48.5
+      "score": 48.1
     }
   ],
   "warnings": [
