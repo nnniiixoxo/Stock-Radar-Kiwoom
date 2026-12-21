@@ -1,27 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-21T09:57:51.065051+09:00",
+  "generated_at": "2026-12-21T11:29:16.853831+09:00",
   "market_date": "2026-12-21",
   "status": "ok",
-  "message": "전일 차트와 장전 수급을 결합한 상승 가능성 점수",
-  "candidate_count": 343,
-  "history_checked": 56,
-  "stocks": [
-    {
-      "code": "030000_AL",
-      "name": "제일기획",
-      "price": 19690.0,
-      "change": "+1.60",
-      "change_pct": 1.6,
-      "expected_volume": 0,
-      "turnover": 0.0,
-      "bid_ask_ratio": 1.0,
-      "rsi14": 48.3,
-      "distance20_pct": 1.24,
-      "turnover_ratio_5_20": 1.4,
-      "score": 66.8
-    }
-  ],
+  "message": "새 기준을 통과한 종목이 없습니다.",
+  "candidate_count": 349,
+  "history_checked": 58,
+  "stocks": [],
   "warnings": [
     "ka10029 조회 실패: 입력 값 오류입니다[1511:필수 입력 값에 값이 존재하지 않습니다. 필수입력 파라미터=trde_qty_cnd]"
   ],
