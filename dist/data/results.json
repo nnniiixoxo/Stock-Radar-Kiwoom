@@ -1,29 +1,12 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-22T12:05:59.564959+09:00",
+  "generated_at": "2026-12-22T13:04:18.365772+09:00",
   "market_date": "2026-12-22",
   "status": "ok",
-  "message": "전일 차트와 장전 수급을 결합한 상승 가능성 점수",
-  "candidate_count": 354,
+  "message": "새 기준을 통과한 종목이 없습니다.",
+  "candidate_count": 344,
   "history_checked": 60,
-  "stocks": [
-    {
-      "code": "068270_AL",
-      "name": "셀트리온",
-      "price": 211000.0,
-      "change": "+1.69",
-      "bid": "+211000",
-      "ask": "+211500",
-      "turnover": 65794.0,
-      "change_pct": 1.69,
-      "expected_volume": 0,
-      "bid_ask_ratio": 1.0,
-      "rsi14": 38.5,
-      "distance20_pct": -2.76,
-      "turnover_ratio_5_20": 0.73,
-      "score": 47.4
-    }
-  ],
+  "stocks": [],
   "warnings": [
     "ka10029 조회 실패: 입력 값 오류입니다[1511:필수 입력 값에 값이 존재하지 않습니다. 필수입력 파라미터=trde_qty_cnd]"
   ],
