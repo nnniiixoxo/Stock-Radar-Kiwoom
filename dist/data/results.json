@@ -1,10 +1,10 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-31T11:16:57.589021+09:00",
+  "generated_at": "2026-12-31T12:48:10.114539+09:00",
   "market_date": "2026-12-31",
   "status": "ok",
   "message": "새 기준을 통과한 종목이 없습니다.",
-  "candidate_count": 325,
+  "candidate_count": 326,
   "history_checked": 59,
   "stocks": [],
   "warnings": [
